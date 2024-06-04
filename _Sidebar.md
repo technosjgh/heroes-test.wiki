@@ -3,3 +3,5 @@
 
 
 [About](About)
+
+[Contact](Contact)
